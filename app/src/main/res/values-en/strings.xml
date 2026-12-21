@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_lunch">Lunch</string>
+    <string name="meal_dinner">Dinner</string>
+    <string name="meal_snack">Snack</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_purple">Purple</string>
+    <string name="theme_purple_dark">Dark purple</string>
+    <string name="settings_dynamic_colors_purple">Purple themes always use their own palette</string>
+    <string name="history_range_week">7 days</string>
+    <string name="history_range_month">30 days</string>
+    <string name="unit_menu_grams">grams</string>
+    <string name="unit_menu_ml">ml</string>
+    <string name="unit_menu_piece">pieces</string>
+    <string name="unit_menu_espresso_cup">espresso cup (%1$d ml)</string>
+    <string name="unit_menu_cup">cup (%1$d ml)</string>
+    <string name="unit_menu_glass">glass (%1$d ml)</string>
+    <string name="unit_menu_wine_glass">wine glass (%1$d ml)</string>
+    <string name="day_today">Today</string>
+    <string name="day_yesterday">Yesterday</string>
+    <string name="day_tomorrow">Tomorrow</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_save_kcal">Save · %1$s kcal</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_change_model">Change model</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_manual_entry">Enter manually</string>
+    <string name="label_meal">Meal</string>
+    <string name="label_quantity">Quantity</string>
+    <string name="label_unit">Unit</string>
+    <string name="error_required_f">Required</string>
+    <string name="quantity_ml_equivalent">= %1$s ml</string>
+    <string name="quantity_grams_equivalent">= %1$s g</string>
+    <string name="label_piece_grams">Grams per piece</string>
+    <string name="error_required_m_pl">Required</string>
+    <string name="error_ai_missing_key">%1$s API key missing: enter it in Settings.</string>
+    <string name="error_ai_invalid_key">Invalid %1$s API key or missing permissions: check it in Settings.</string>
+    <string name="error_ai_missing_model">The model name is missing: enter it in Settings.</string>
+    <string name="error_ai_invalid_base_url">The service address is missing or invalid: check it in Settings (it must start with https://).</string>
+    <string name="error_ai_model_not_found">Model \"%1$s\" is not available: check its name in Settings.</string>
+    <string name="error_ai_rate_limited">Request limit reached, try again shortly.</string>
+    <string name="error_network">No Internet connection: check the network and try again.</string>
+    <string name="error_ai_invalid_response">Invalid AI response. Try again or enter the foods manually.</string>
+    <string name="error_ai_blocked">The AI refused the request (%1$s).</string>
+    <string name="error_ai_http">%1$s service error (%2$d).</string>
+    <string name="error_ai_http_detail">%1$s service error (%2$d): %3$s</string>
+    <string name="error_off_not_found">Product not found on Open Food Facts.</string>
+    <string name="error_off_server">Open Food Facts is not responding (error %1$d). Try again later.</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Close</string>
+    <string name="action_add">Add</string>
+    <string name="action_undo">Undo</string>
+    <string name="today_photo_needs_key">Photo analysis needs an AI and its API key</string>
+    <string name="today_describe_needs_key">Describing your meals needs an AI and its API key</string>
+    <string name="today_add_to_meal">Add to %1$s</string>
+    <string name="today_no_camera">No camera app available</string>
+    <string name="today_history">History</string>
+    <string name="today_empty">No entries for this day.\nTap + next to a meal or at the bottom to add a food.</string>
+    <string name="today_go_to_today">Go to today</string>
+    <string name="today_previous_day">Previous day</string>
+    <string name="today_next_day">Next day</string>
+    <string name="today_over_goal">%1$s kcal over the goal</string>
+    <string name="today_remaining">%1$s kcal left</string>
+    <string name="macro_protein">Protein</string>
+    <string name="macro_carbs">Carbs</string>
+    <string name="macro_fat">Fat</string>
+    <string name="macro_short_protein">P %1$s</string>
+    <string name="macro_short_carbs">C %1$s</string>
+    <string name="macro_short_fat">F %1$s</string>
+    <string name="fab_photo">Photo</string>
+    <string name="fab_barcode">Barcode</string>
+    <string name="fab_manual">Manual</string>
+    <string name="fab_recent">Recent</string>
+    <string name="fab_describe">Describe</string>
+
+    <string name="describe_title">Describe your meals</string>
+    <string name="describe_title_meal">Describe: %1$s</string>
+    <string name="describe_intro">Type or dictate what you ate, even over several meals: the AI recognizes the foods, estimates the amounts and splits them into meals. You can check everything before saving.</string>
+    <string name="describe_intro_meal">Type or dictate what you ate: the AI recognizes the foods and estimates the amounts. You can check everything before saving.</string>
+    <string name="describe_label">What you ate</string>
+    <string name="describe_placeholder">E.g. cappuccino and a croissant for breakfast, 80 g of pasta with tomato sauce and a salad for lunch, a margherita pizza for dinner</string>
+    <string name="describe_placeholder_meal">E.g. 80 g of pasta with tomato sauce, a salad and an apple</string>
+    <string name="describe_dictate">Dictate</string>
+    <string name="describe_speak_prompt">Say what you ate</string>
+    <string name="describe_text_first">First type or dictate what you ate</string>
+    <string name="describe_meal_of_food">Meal: %1$s</string>
+    <string name="today_burned">%1$s kcal burned</string>
+    <string name="today_goal_with_burned">%1$s (goal %2$d + %3$d)</string>
+    <string name="copy_action">Copy</string>
+    <string name="copy_day">Copy the day</string>
+    <string name="copy_day_title">Copy the day to…</string>
+    <string name="copy_meal">Copy the meal</string>
+    <string name="copy_meal_title">Copy the meal to…</string>
+    <string name="copy_entry_title">Copy the entry to…</string>
+    <string name="copy_entry">Copy to…</string>
+    <string name="copy_duplicate">Duplicate</string>
+    <string name="copy_go">Go</string>
+    <string name="entry_actions">More actions</string>
+    <string name="recent_title">Recent and favorites</string>
+    <string name="recent_search">Search</string>
+    <string name="recent_favorites">Favorites</string>
+    <string name="recent_recent">Recent</string>
+    <string name="recent_empty">The foods you add to the diary show up here: tap one to add it again.</string>
+    <string name="recent_no_results">No foods found.</string>
+    <string name="recent_add_favorite">Add to favorites</string>
+    <string name="recent_remove_favorite">Remove from favorites</string>
+    <string name="recent_remove">Remove from the list</string>
+    <string name="entry_suggestions">Already used</string>
+    <string name="barcode_offline">No connection: values saved on the phone.</string>
+    <string name="entry_title_edit">Edit entry</string>
+    <string name="entry_title_new">New entry</string>
+    <string name="photo_content_description">Meal photo</string>
+    <string name="entry_name">Name</string>
+    <string name="entry_name_placeholder">e.g. 2 slices of wholemeal bread</string>
+    <string name="entry_name_required">Enter a name</string>
+    <string name="entry_name_ai_hint">The AI estimate uses the name and, if set, the quantity</string>
+    <string name="label_kcal">Kcal</string>
+    <string name="error_required_pl">Required</string>
+    <string name="entry_kcal_auto_scale">Recalculated when the quantity changes</string>
+    <string name="entry_macros_optional">Macronutrients (optional)</string>
+    <string name="entry_protein_g">Protein g</string>
+    <string name="entry_carbs_g">Carbs g</string>
+    <string name="entry_fat_g">Fat g</string>
+    <string name="error_invalid">Invalid</string>
+    <string name="entry_delete_title">Delete this entry?</string>
+    <string name="entry_delete_text">\"%1$s\" will be removed from the diary.</string>
+    <string name="entry_ai_running">Estimating…</string>
+    <string name="entry_ai_button">Estimate with AI</string>
+    <string name="entry_ai_name_first">First type in the Name field what you ate or drank.</string>
+    <string name="entry_ai_nothing_found">The AI found no foods in the description.</string>
+    <string name="entry_ai_crea_values">Values from the CREA tables: %1$s.</string>
+    <string name="photo_title">Photo analysis</string>
+    <string name="photo_notes">Notes (optional)</string>
+    <string name="photo_notes_placeholder">e.g. with oil, large portion</string>
+    <string name="photo_analyze_again">Analyze again</string>
+    <string name="photo_analyze">Analyze</string>
+    <string name="photo_analyzing">Analyzing…</string>
+    <string name="photo_nothing_found">No foods recognized. You can add them manually.</string>
+    <string name="photo_review_hint">Check and fix the values: changing the grams recalculates kcal and macros.</string>
+    <string name="photo_add_food">Add food</string>
+    <string name="label_total">Total</string>
+    <string name="photo_nutrition_source">Nutrition source: %1$s</string>
+    <string name="photo_discard_title">Discard the analysis?</string>
+    <string name="photo_discard_text">Unsaved foods will be lost.</string>
+    <string name="photo_discard">Discard</string>
+    <string name="photo_unreadable">The photo can\'t be read. You can still enter the foods manually.</string>
+    <string name="photo_food">Food</string>
+    <string name="photo_remove_food">Remove food</string>
+    <string name="photo_values_crea">CREA values: %1$s</string>
+    <string name="photo_values_ai">Values estimated by the AI</string>
+    <string name="photo_use_ai">Use AI estimate</string>
+    <string name="photo_use_crea">Use CREA</string>
+    <string name="label_grams">Grams</string>
+    <string name="photo_protein_short">Prot. g</string>
+    <string name="photo_carbs_short">Carbs g</string>
+    <string name="confidence_label">Confidence: %1$s</string>
+    <string name="confidence_high">high</string>
+    <string name="confidence_medium">medium</string>
+    <string name="confidence_low">low</string>
+    <string name="barcode_no_nutrition">\"%1$s\" is on Open Food Facts but has no nutrition facts.</string>
+    <string name="barcode_scanner_downloading">The scanner is being downloaded from Google Play services: try again in a moment.</string>
+    <string name="barcode_scanner_unavailable">Scanner not available. Try again or type the code.</string>
+    <string name="barcode_title">Barcode</string>
+    <string name="barcode_searching">Looking up product %1$s…</string>
+    <string name="barcode_not_found">No product with code %1$s on Open Food Facts.</string>
+    <string name="barcode_intro">Point the camera at the barcode of a packaged product: nutrition facts come from Open Food Facts.</string>
+    <string name="barcode_scan">Scan</string>
+    <string name="barcode_type_code">Or type the code</string>
+    <string name="barcode_search">Search</string>
+    <string name="barcode_per_100">Per 100 %1$s: %2$s</string>
+    <string name="barcode_diary_name">Name in the diary</string>
+    <string name="barcode_one_serving">1 serving (%1$s %2$s)</string>
+    <string name="barcode_package">Package (%1$s %2$s)</string>
+    <string name="barcode_one_serving_pieces">1 serving (%1$s, %2$s %3$s)</string>
+    <string name="barcode_one_piece">1 %1$s (%2$s g)</string>
+    <string name="macro_protein_g">Protein %1$s g</string>
+    <string name="macro_carbs_g">Carbs %1$s g</string>
+    <string name="macro_fat_g">Fat %1$s g</string>
+    <string name="extra_fiber_g">Fiber %1$s g</string>
+    <string name="extra_sugars_g">Sugars %1$s g</string>
+    <string name="extra_salt_g">Salt %1$s g</string>
+    <string name="label_fiber_g">Fiber g</string>
+    <string name="label_sugars_g">Sugars g</string>
+    <string name="label_salt_g">Salt g</string>
+    <string name="entry_extras_optional">Other values (optional)</string>
+    <string name="barcode_scan_another">Scan another product</string>
+    <!-- Quality score of the scanned products -->
+    <string name="quality_title">Quality score</string>
+    <string name="quality_details">Details</string>
+    <string name="quality_band_poor">Poor</string>
+    <string name="quality_band_mediocre">Mediocre</string>
+    <string name="quality_band_good">Good</string>
+    <string name="quality_band_excellent">Excellent</string>
+    <plurals name="quality_badge_description">
+        <item quantity="one">Quality score %1$d out of 100, %2$s</item>
+        <item quantity="other">Quality score %1$d out of 100, %2$s</item>
+    </plurals>
+    <string name="quality_header">%1$s · %2$d/100</string>
+    <string name="quality_points">%1$d/%2$d</string>
+    <string name="quality_unrated_not_applicable">No score for this kind of product (for example coffee, tea, spices or alcohol).</string>
+    <string name="quality_unrated_missing_nutrition">No score: Open Food Facts lacks the nutrition facts or the category of the product.</string>
+    <string name="quality_unrated_missing_ingredients">No score: Open Food Facts lacks the ingredient list, so the additives are unknown.</string>
+    <string name="quality_capped">The product contains a high-risk additive, so the score can\'t go above %1$d.</string>
+    <string name="quality_section_nutrition">Nutrition</string>
+    <string name="quality_section_additives">Additives</string>
+    <string name="quality_section_organic">Organic</string>
+    <string name="quality_section_processing">Processing</string>
+    <string name="quality_per_100g">Values per 100 g</string>
+    <string name="quality_per_100ml">Values per 100 ml</string>
+    <string name="quality_water">Water: full marks for nutrition.</string>
+    <string name="quality_no_nutrition">Nutrition facts not available.</string>
+    <string name="quality_no_ingredients">Ingredients not available.</string>
+    <string name="quality_no_additives">No additives.</string>
+    <string name="quality_sweeteners">Contains sweeteners</string>
+    <string name="quality_risk_high">High risk</string>
+    <string name="quality_risk_moderate">Moderate risk</string>
+    <string name="quality_risk_none">No risk reported</string>
+    <string name="quality_risk_explanation">The risk is that some population groups exceed the acceptable daily intake, according to the EFSA re-evaluations.</string>
+    <string name="quality_organic_yes">Organic product</string>
+    <string name="quality_organic_no">Not organic</string>
+    <string name="quality_nova">%1$s (NOVA %2$d)</string>
+    <string name="quality_nova_note">Extra information: it doesn\'t count in the score.</string>
+    <string name="quality_method_title">How it is computed</string>
+    <string name="quality_method">Nutrition, 60 points: the Nutri-Score 2023 algorithm on the values per 100 g or 100 ml. Additives, 30 points: −15 for each high-risk additive and −8 for each moderate-risk additive according to EFSA; with a high-risk additive the score can\'t go above 49. Organic, 10 points. Bands: 0–24 poor, 25–49 mediocre, 50–74 good, 75–100 excellent.</string>
+    <string name="quality_disclaimer">This is an indicative, independent rating by PhotoKCal, based on the available data: it isn\'t approved by health authorities and isn\'t medical advice. Diet is only one part of a healthy lifestyle, together with exercise, sleep and other factors.</string>
+    <string name="quality_source">Data: Open Food Facts (ODbL license) and EFSA re-evaluations of food additives.</string>
+    <string name="quality_open_off">View on Open Food Facts</string>
+    <string name="quality_day_title">Quality of packaged products</string>
+    <plurals name="quality_day_products">
+        <item quantity="one">%1$d product rated</item>
+        <item quantity="other">average of %1$d products, weighted by calories</item>
+    </plurals>
+    <string-array name="quality_energy">
+        <item>Low in calories</item>
+        <item>Average calories</item>
+        <item>High in calories</item>
+    </string-array>
+    <string-array name="quality_sugars">
+        <item>Low in sugar</item>
+        <item>Average sugar</item>
+        <item>High in sugar</item>
+    </string-array>
+    <string-array name="quality_saturated_fat">
+        <item>Low in saturated fat</item>
+        <item>Average saturated fat</item>
+        <item>High in saturated fat</item>
+    </string-array>
+    <string-array name="quality_salt">
+        <item>Low in salt</item>
+        <item>Average salt</item>
+        <item>High in salt</item>
+    </string-array>
+    <string-array name="quality_proteins">
+        <item>Little protein</item>
+        <item>Good amount of protein</item>
+        <item>High in protein</item>
+    </string-array>
+    <string-array name="quality_fiber">
+        <item>Little fiber</item>
+        <item>Good amount of fiber</item>
+        <item>High in fiber</item>
+    </string-array>
+    <string-array name="quality_fruits_vegetables">
+        <item>Little fruit, vegetables and legumes</item>
+        <item>Some fruit, vegetables or legumes</item>
+        <item>Rich in fruit, vegetables or legumes</item>
+    </string-array>
+    <string-array name="quality_nova">
+        <item>Unprocessed or minimally processed</item>
+        <item>Processed culinary ingredient</item>
+        <item>Processed food</item>
+        <item>Ultra-processed food</item>
+    </string-array>
+    <string name="history_title">History</string>
+    <string name="history_average">Daily average</string>
+    <string name="history_logged_days">Days logged</string>
+    <string name="history_within_goal">Within goal</string>
+    <string name="history_x_of_y">%1$d of %2$d</string>
+    <string name="history_stats_note">Stats on completed days, today excluded.</string>
+    <string name="history_days">Days</string>
+    <string name="history_no_entries">no entries</string>
+    <string name="history_over_goal_by">%1$s kcal over the goal</string>
+    <string name="history_chart_hint">Dashed line: %1$d kcal goal. Tap a column for details.</string>
+    <string name="history_day_over">%1$s kcal · %2$s over the goal</string>
+    <string name="history_day_under">%1$s kcal · %2$s under the goal</string>
+    <string name="history_open_day">Open day</string>
+    <string name="settings_connection_ok">Connection successful: %1$s</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_summary_reminders_none">No reminders on</string>
+    <plurals name="settings_summary_reminders">
+        <item quantity="one">%1$d reminder on</item>
+        <item quantity="other">%1$d reminders on</item>
+    </plurals>
+    <string name="settings_summary_ai_missing">%1$s · to set up</string>
+    <string name="settings_summary_health_off">Not connected</string>
+    <string name="settings_summary_data">Backup, restore and diary export</string>
+    <string name="settings_summary_appearance">Theme: %1$s · Language: %2$s</string>
+    <string name="settings_summary_privacy">Usage statistics and crash reports</string>
+    <string name="settings_summary_bottle">Bottle %1$d ml</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_dynamic_colors">Dynamic colors</string>
+    <string name="settings_dynamic_colors_hint">Use the colors of the phone wallpaper</string>
+    <string name="settings_ai_title">Artificial intelligence</string>
+    <string name="settings_ai_hint">Recognizes meals from photos and estimates values from descriptions. Choose the service and use your own API key: it stays on this phone only.</string>
+    <string name="ai_provider_compatible">OpenAI-compatible</string>
+    <string name="settings_base_url">Service address</string>
+    <string name="settings_base_url_hint">Base address of the OpenAI-compatible API, for example https://openrouter.ai/api/v1</string>
+    <string name="settings_api_key">API key</string>
+    <string name="settings_api_key_optional">API key (if the service needs one)</string>
+    <string name="settings_hide">Hide</string>
+    <string name="settings_show">Show</string>
+    <string name="settings_get_api_key_gemini">Create a free API key on Google AI Studio</string>
+    <string name="settings_get_api_key_openai">Create an API key on OpenAI Platform</string>
+    <string name="settings_get_api_key_anthropic">Create an API key on the Claude Platform</string>
+    <string name="settings_model">Model</string>
+    <string name="settings_model_compatible_hint">The model name as the service lists it. Photos need a model that reads images.</string>
+    <string name="settings_test_connection">Test connection</string>
+    <string name="settings_use_crea">Use CREA tables</string>
+    <string name="settings_use_crea_hint">The AI recognizes food and grams, the kcal come from the food composition tables when there is a matching food. Source: %1$s.</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="settings_data">Backup and data</string>
+    <string name="health_title">Health Connect</string>
+    <string name="health_intro">With Health Connect, PhotoKCal reads your steps and the calories burned by moving, and writes weight and water so other health apps can see them.</string>
+    <string name="health_not_supported">Health Connect isn\'t available on this phone.</string>
+    <string name="health_install">Install Health Connect</string>
+    <string name="health_connect">Connect</string>
+    <string name="health_connected">Connected</string>
+    <string name="health_disconnect">Disconnect</string>
+    <string name="health_partial">Some permissions weren\'t granted.</string>
+    <string name="health_permissions">Manage permissions</string>
+    <string name="health_write">Write weight and water</string>
+    <string name="health_write_hint">Every weigh-in and every glass from now on.</string>
+    <string name="health_add_burned">Add burned calories to the goal</string>
+    <string name="health_add_burned_hint">On the days you move more you can eat more. Set the profile activity to \"Sedentary\", otherwise exercise is counted twice.</string>
+    <string name="health_privacy_title">Health data and privacy</string>
+    <string name="health_privacy_read">Reading: PhotoKCal reads the steps and active calories of the day shown in Today from Health Connect, only to show them and, if you choose so, to add the calories to the goal.</string>
+    <string name="health_privacy_write">Writing: if the option is on, PhotoKCal writes the recorded weight and the water of each day to Health Connect.</string>
+    <string name="health_privacy_storage">This data stays on the phone: PhotoKCal doesn\'t send it to any server and doesn\'t include it in the backup. You can remove the permissions at any time from Health Connect or with \"Disconnect\" in Settings.</string>
+    <string name="data_export">Export backup</string>
+    <string name="data_export_hint">Diary, weight, water, saved foods and settings in a JSON file. It doesn\'t contain the API key or the photos.</string>
+    <string name="data_restore">Restore backup</string>
+    <string name="data_restore_hint">From a file made with \"Export backup\".</string>
+    <string name="data_csv">Export diary (CSV)</string>
+    <string name="data_csv_hint">All entries, to open with Excel or Google Sheets.</string>
+    <string name="data_export_done">Backup saved</string>
+    <string name="data_csv_done">Diary exported</string>
+    <string name="data_error_write">The file couldn\'t be written.</string>
+    <string name="data_error_invalid">The file isn\'t a PhotoKCal backup or it is damaged.</string>
+    <string name="data_error_newer">The backup was made with a newer version of PhotoKCal: update the app to restore it.</string>
+    <string name="data_restore_title">Restore backup</string>
+    <string name="data_restore_empty">Backup of %1$s without diary entries.</string>
+    <string name="data_restore_replace">Replace everything</string>
+    <string name="data_restore_merge">Merge</string>
+    <string name="data_restore_explain">Replace everything: deletes the diary, weight, water and saved foods on this phone and restores the settings too.\nMerge: only adds the missing entries, the settings stay as they are.</string>
+    <string name="csv_source_photo">Photo</string>
+    <string name="csv_source_manual">Manual</string>
+    <string name="csv_source_barcode">Barcode</string>
+    <plurals name="unit_grams">
+        <item quantity="one">g</item>
+        <item quantity="other">g</item>
+    </plurals>
+    <plurals name="unit_ml">
+        <item quantity="one">ml</item>
+        <item quantity="other">ml</item>
+    </plurals>
+    <plurals name="data_restore_summary">
+        <item quantity="one">Backup of %2$s: %1$d diary entry, from %3$s to %4$s.</item>
+        <item quantity="other">Backup of %2$s: %1$d diary entries, from %3$s to %4$s.</item>
+    </plurals>
+    <plurals name="data_restore_done">
+        <item quantity="one">%1$d entry restored</item>
+        <item quantity="other">%1$d entries restored</item>
+    </plurals>
+    <string-array name="csv_columns">
+        <item>Date</item>
+        <item>Meal</item>
+        <item>Name</item>
+        <item>Quantity</item>
+        <item>Unit</item>
+        <item>Grams</item>
+        <item>Kcal</item>
+        <item>Protein g</item>
+        <item>Carbs g</item>
+        <item>Fat g</item>
+        <item>Fiber g</item>
+        <item>Sugars g</item>
+        <item>Salt g</item>
+        <item>Source</item>
+        <item>Barcode</item>
+    </string-array>
+    <plurals name="today_steps">
+        <item quantity="one">%1$s step</item>
+        <item quantity="other">%1$s steps</item>
+    </plurals>
+    <plurals name="copy_done">
+        <item quantity="one">Entry copied: %2$s</item>
+        <item quantity="other">%1$d entries copied: %2$s</item>
+    </plurals>
+    <plurals name="unit_piece">
+        <item quantity="one">piece</item>
+        <item quantity="other">pieces</item>
+    </plurals>
+    <plurals name="unit_espresso_cup">
+        <item quantity="one">espresso cup</item>
+        <item quantity="other">espresso cups</item>
+    </plurals>
+    <plurals name="unit_cup">
+        <item quantity="one">cup</item>
+        <item quantity="other">cups</item>
+    </plurals>
+    <plurals name="unit_glass">
+        <item quantity="one">glass</item>
+        <item quantity="other">glasses</item>
+    </plurals>
+    <plurals name="unit_wine_glass">
+        <item quantity="one">wine glass</item>
+        <item quantity="other">wine glasses</item>
+    </plurals>
+    <plurals name="history_chart_description">
+        <item quantity="one">Calorie chart of the last day, goal %2$d kcal</item>
+        <item quantity="other">Calorie chart of the last %1$d days, goal %2$d kcal</item>
+    </plurals>
+    <string name="app_icon_title">App icon</string>
+    <string name="app_icon_green">Green</string>
+    <string name="app_icon_black">Black</string>
+    <string name="app_icon_purple">Purple</string>
+    <string name="app_icon_hint">The new icon shows up in the launcher after a few seconds.</string>
+    <!-- Reminders -->
+    <string name="reminder_daily_summary">Evening summary</string>
+    <string name="reminder_weekly_summary">Weekly summary</string>
+    <string name="reminder_water_half">Water: half the goal</string>
+    <string name="reminder_water_half_hint">If you aren\'t halfway yet</string>
+    <string name="reminder_water_goal">Water: goal</string>
+    <string name="reminder_water_goal_hint">If you haven\'t reached it yet</string>
+    <string name="reminder_update">New version</string>
+    <string name="reminder_update_hint">Checks GitHub for an update (needs a connection)</string>
+    <string name="reminder_update_title">PhotoKCal %1$s is available</string>
+    <string name="reminder_update_text">Tap to see what\'s new and update.</string>
+    <string name="channel_water_reminders">Water reminders</string>
+    <string name="channel_updates">Updates</string>
+    <string name="reminder_water_half_title">Halfway through today\'s water?</string>
+    <string name="reminder_water_goal_title">Today\'s water goal</string>
+    <string name="reminder_water_text">%1$s. %2$s</string>
+    <plurals name="reminder_water_missing_half">
+        <item quantity="one">%1$s more glass to reach half the goal.</item>
+        <item quantity="other">%1$s more glasses to reach half the goal.</item>
+    </plurals>
+    <plurals name="reminder_water_missing_goal">
+        <item quantity="one">%1$s more glass to reach the goal.</item>
+        <item quantity="other">%1$s more glasses to reach the goal.</item>
+    </plurals>
+    <string name="reminder_weekly_day">On Sundays</string>
+    <string name="channel_meal_reminders">Meal reminders</string>
+    <string name="channel_summaries">Summaries</string>
+    <string name="reminder_breakfast_title">Did you log breakfast?</string>
+    <string name="reminder_lunch_title">Did you log lunch?</string>
+    <string name="reminder_snack_title">Did you log your snack?</string>
+    <string name="reminder_dinner_title">Did you log dinner?</string>
+    <string name="reminder_meal_text">Add a photo, a barcode or a manual entry.</string>
+    <string name="reminder_daily_title">Today\'s summary</string>
+    <string name="reminder_daily_empty">Nothing logged today: tap to add your meals.</string>
+    <string name="reminder_daily_within">%1$s / %2$d kcal: %3$s kcal left.</string>
+    <string name="reminder_daily_over">%1$s / %2$d kcal: %3$s kcal over the goal.</string>
+    <string name="reminder_weekly_title">Your week</string>
+    <string name="reminder_weekly_empty">No days logged in the last 7 days.</string>
+    <string name="reminder_weekly_text">Average %1$s kcal a day · within goal: %2$d/%3$d</string>
+    <string name="settings_reminders">Reminders and news</string>
+    <string name="settings_reminders_hint">Notifications from the phone itself, even offline (except the new version one, which asks GitHub). Meal reminders are skipped if the meal is already logged, water ones if you have already drunk enough.</string>
+    <string name="settings_notifications_off">PhotoKCal notifications are turned off.</string>
+    <string name="settings_notifications_enable">Turn on</string>
+    <string name="settings_reminder_time">Time</string>
+    <!-- News (push) and privacy (Firebase) -->
+    <string name="settings_news">PhotoKCal news</string>
+    <string name="settings_news_hint">A notification when there is something new worth knowing, such as a new feature. They\'re rare.</string>
+    <string name="channel_news">PhotoKCal news</string>
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_consent_title">Help improve PhotoKCal</string>
+    <string name="privacy_consent_text">Would you like to send usage statistics and crash reports? They show which features are used and help fix errors. They go through Google Firebase and are tied to a random code of this install, not to your name or account.</string>
+    <string name="privacy_never_sent">Your meals, amounts, weight, photos and other health data are never sent.</string>
+    <string name="privacy_consent_change">You can change your mind at any time in Settings → Privacy.</string>
+    <string name="privacy_consent_notifications">Right after, Android asks for permission to show notifications: they are needed for the reminders you turn on and for PhotoKCal news.</string>
+    <string name="privacy_consent_allow">Allow</string>
+    <string name="privacy_consent_deny">No thanks</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="privacy_usage_stats">Usage statistics</string>
+    <string name="privacy_usage_stats_hint">Screens opened, features used (photo, barcode, which AI and whether it answered) and app version.</string>
+    <string name="privacy_crash_reports">Crash reports</string>
+    <string name="privacy_crash_reports_hint">When the app closes because of an error: where in the code, phone model and Android version.</string>
+    <!-- Profile, goals and weight log -->
+    <string name="sex_male">Male</string>
+    <string name="sex_female">Female</string>
+    <string name="sex_unspecified">Prefer not to say</string>
+    <string name="activity_sedentary">Sedentary</string>
+    <string name="activity_sedentary_hint">Desk job, little or no exercise</string>
+    <string name="activity_light">Lightly active</string>
+    <string name="activity_light_hint">Light exercise 1–3 days a week</string>
+    <string name="activity_moderate">Moderately active</string>
+    <string name="activity_moderate_hint">Moderate exercise 3–5 days a week</string>
+    <string name="activity_active">Very active</string>
+    <string name="activity_active_hint">Hard exercise 6–7 days a week</string>
+    <string name="activity_very_active">Extremely active</string>
+    <string name="activity_very_active_hint">Physical job or training twice a day</string>
+    <string name="goal_lose">Lose weight (~0.5 kg/week)</string>
+    <string name="goal_lose_slowly">Lose slowly (~0.25 kg/week)</string>
+    <string name="goal_maintain">Maintain weight</string>
+    <string name="goal_gain">Gain (~0.25 kg/week)</string>
+    <string name="profile_title">Profile and goals</string>
+    <string name="profile_section">Profile</string>
+    <string name="profile_sex">Sex</string>
+    <string name="profile_birth_year">Year of birth</string>
+    <string name="profile_height_cm">Height cm</string>
+    <string name="profile_weight_kg">Weight kg</string>
+    <string name="profile_range_error">Between %1$d and %2$d</string>
+    <string name="profile_last_weigh_in">Last weigh-in: %1$s. A new value becomes today\'s weigh-in.</string>
+    <string name="profile_weight_hint">The weight is saved in the log as today\'s weigh-in.</string>
+    <string name="weight_log_title">Weight log</string>
+    <string name="profile_under_age">The formula is meant for adults: under 18, ask a pediatrician or a nutritionist.</string>
+    <string name="profile_activity">Activity</string>
+    <string name="profile_goal">Goal</string>
+    <string name="profile_estimate_title">Estimate (Mifflin-St Jeor formula; water: LARN)</string>
+    <string name="profile_estimate_missing">Fill in sex, year of birth, height, weight and activity to see the suggested calories.</string>
+    <string name="profile_bmr">Basal metabolic rate</string>
+    <string name="profile_tdee">Daily energy expenditure</string>
+    <string name="profile_suggested">Suggested calories</string>
+    <string name="profile_estimate_limited">The value was raised to the recommended minimum so calories aren\'t cut too much. For stricter diets, ask a doctor.</string>
+    <string name="profile_use_suggestion">Use these values as goals</string>
+    <string name="profile_goals_section">Daily goals</string>
+    <string name="profile_goals_hint">Use the suggested values or type your own, e.g. those given by your doctor or nutritionist. Macronutrients are optional.</string>
+    <string name="profile_kcal_goal">Kcal per day</string>
+    <string name="profile_macros_kcal">The macronutrients add up to %1$d kcal.</string>
+    <string name="profile_macros_kcal_far">The macronutrients add up to %1$d kcal, far from the kcal goal.</string>
+    <string name="profile_disclaimer">Suggested calories, macronutrients and water are estimates based on formulas for the general population: they don\'t replace advice from a doctor or nutritionist.</string>
+    <string name="weight_range_month">30 days</string>
+    <string name="weight_range_quarter">90 days</string>
+    <string name="weight_range_year">1 year</string>
+    <string name="weight_add">Add weigh-in</string>
+    <string name="weight_empty">No weigh-ins in this period. Tap + to add one.</string>
+    <string name="weight_change_in_range">%1$s kg in this period</string>
+    <string name="weight_all_title">All weigh-ins</string>
+    <string name="weight_delete_title">Delete this weigh-in?</string>
+    <string name="history_weight_empty">No weigh-ins in this period: tap to log your weight</string>
+    <plurals name="weight_chart_description">
+        <item quantity="one">Weight chart with %1$d weigh-in</item>
+        <item quantity="other">Weight chart with %1$d weigh-ins</item>
+    </plurals>
+    <!-- Water counter (Today and widget) -->
+    <string name="water_title">Water</string>
+    <string name="water_add_glass">Add a glass of water</string>
+    <string name="water_remove_glass">Remove a glass of water</string>
+    <string name="water_add_bottle">Add the bottle</string>
+    <string name="water_add_bottle_ml">Add the bottle (%1$d ml)</string>
+    <string name="water_bottle_added">+%1$d ml: bottle finished!</string>
+    <string name="water_goal_reached">Water goal reached!</string>
+    <string name="water_liters">%1$s of %2$s</string>
+    <plurals name="water_glasses_of_goal">
+        <item quantity="one">%1$s of %2$d glass</item>
+        <item quantity="other">%1$s of %2$d glasses</item>
+    </plurals>
+    <string name="widget_water_name">Glasses of water</string>
+    <string name="widget_water_description">Today\'s glasses of water and shortcuts to add a meal</string>
+    <string name="widget_add_photo">Add a meal from a photo</string>
+    <string name="widget_add_manual">Add a meal manually</string>
+    <string name="shortcut_photo_short">Meal photo</string>
+    <string name="shortcut_manual_short">Manual meal</string>
+    <string name="shortcut_share_short">Share day</string>
+    <string name="shortcut_share_long">Share today</string>
+    <string name="shortcut_water_short">+1 water</string>
+    <string name="shortcut_water_long">+1 glass of water</string>
+    <string name="shortcut_water_added">Glass added: %1$s</string>
+    <string name="shortcut_bottle_short">+1 bottle</string>
+    <string name="shortcut_bottle_long">+1 bottle</string>
+    <string name="shortcut_bottle_added">Bottle added: %1$s</string>
+    <string name="shortcut_bottle_missing">No bottle: set it in your profile.</string>
+    <string name="profile_water_goal">Water glasses</string>
+    <string name="profile_glass_ml">Glass ml</string>
+    <string name="profile_water_goal_liters">Water goal: %1$s a day.</string>
+    <string name="profile_bottle_section">Your water bottle</string>
+    <string name="profile_bottle_hint">When you finish your bottle, add it all with one tap: on the Home screen, in the widget, in the water reminders and in the app icon shortcuts. Leave the capacity empty to not use it.</string>
+    <string name="profile_bottle_name">Name (optional)</string>
+    <string name="profile_bottle_ml">Capacity ml</string>
+    <string name="profile_bottle_scan">Barcode</string>
+    <string name="profile_bottle_photo">AI photo</string>
+    <string name="profile_bottle_found">%1$s: %2$d ml. Check and save.</string>
+    <string name="profile_bottle_found_unnamed">Capacity: %1$d ml. Check and save.</string>
+    <string name="profile_bottle_no_capacity">\"%1$s\" is on Open Food Facts but without a valid capacity: type it in.</string>
+    <string name="profile_bottle_not_recognized">The AI didn\'t recognize a bottle in the photo. Try again or type the capacity.</string>
+    <string name="profile_water_suggested">Water to drink</string>
+    <plurals name="profile_water_glasses">
+        <item quantity="one">%1$d glass</item>
+        <item quantity="other">%1$d glasses</item>
+    </plurals>
+    <string name="profile_water_hint" formatted="false">LARN/EFSA reference: 2.5 L of water a day for men and 2.0 L for women (30 ml per kg if the weight gives more), about 80% of it from drinks, plus 200 ml for each activity level.</string>
+
+    <string name="profile_name">Name</string>
+    <string name="profile_name_hint">Needed to share your days.</string>
+    <string name="profile_photo_choose">Choose photo</string>
+    <string name="profile_photo_take">Take photo</string>
+    <string name="profile_photo_remove">Remove</string>
+    <string name="profile_photo_error">Can\'t read the photo</string>
+
+    <string name="share_day">Share the day</string>
+    <string name="share_needs_name">To share, add your name in the profile.</string>
+    <string name="share_title">Share</string>
+    <string name="share_action">Share the link</string>
+    <string name="share_period_day">Day</string>
+    <string name="share_period_week">Last 7 days</string>
+    <string name="share_what">What to show</string>
+    <string name="share_photo">Profile photo</string>
+    <string name="share_goals">Goals</string>
+    <string name="share_nothing">Choose at least one thing to show.</string>
+    <string name="share_preview">Preview</string>
+    <string name="share_preview_hint">This is what people opening the link with PhotoKCal will see.</string>
+    <string name="share_text_day">My day on PhotoKCal (%1$s):</string>
+    <string name="share_text_week">My week on PhotoKCal (%1$s – %2$s):</string>
+
+    <string name="shared_title_day">Shared day</string>
+    <string name="shared_title_week">Shared week</string>
+    <string name="shared_calories">Calories</string>
+    <string name="shared_macros">Macronutrients</string>
+    <string name="shared_meals">Meals</string>
+    <string name="shared_weight">Weight</string>
+    <string name="shared_weight_value">%1$s kg</string>
+    <string name="shared_weight_change">%1$s → %2$s kg (%3$s)</string>
+    <string name="shared_within_goal">Within the goal</string>
+    <string name="shared_goal_reached">Goal reached</string>
+    <string name="shared_no_meals">No meals logged.</string>
+    <string name="shared_no_days">No days logged.</string>
+    <string name="shared_week_range">%1$s – %2$s</string>
+    <string name="shared_avg_kcal">Average: %1$s kcal a day</string>
+    <string name="shared_avg_macros">Average:</string>
+    <plurals name="shared_days_within">
+        <item quantity="one">Within the goal: %1$d of %2$d logged day</item>
+        <item quantity="other">Within the goal: %1$d of %2$d logged days</item>
+    </plurals>
+    <string name="shared_avg_water">Average: %1$s a day</string>
+    <plurals name="shared_days_water">
+        <item quantity="one">Goal reached: %1$d of %2$d day</item>
+        <item quantity="other">Goal reached: %1$d of %2$d days</item>
+    </plurals>
+    <string name="shared_days">Day by day</string>
+    <string name="shared_selected_day">%1$s: %2$s kcal</string>
+    <string name="shared_footer">Shared with PhotoKCal on %1$s · read only, not saved to your diary.</string>
+    <string name="shared_invalid">This link isn\'t valid: it is incomplete or has been edited.</string>
+    <string name="shared_newer_version">This link was made with a newer version of PhotoKCal: update the app to open it.</string>
+    <plurals name="shared_water_glasses">
+        <item quantity="one">%1$s glass</item>
+        <item quantity="other">%1$s glasses</item>
+    </plurals>
+
+    <!-- App updates (GitHub Releases) and changelog -->
+    <string name="settings_about">About</string>
+    <string name="settings_whats_new">What\'s new in each version</string>
+    <string name="settings_check_updates">Check for updates</string>
+    <string name="settings_up_to_date">You already have the latest version.</string>
+    <string name="settings_check_failed">Check failed: check your connection and try again.</string>
+    <string name="update_available_title">Update available</string>
+    <string name="update_available_text">PhotoKCal %1$s is available (you have %2$s).</string>
+    <string name="update_available_whats_new">What\'s new:</string>
+    <string name="update_action_install">Update</string>
+    <string name="update_action_later">Later</string>
+    <string name="update_action_allow">Allow</string>
+    <string name="update_action_browser">Download in the browser</string>
+    <string name="update_permission_title">Install permission</string>
+    <string name="update_permission_text">To install the update, PhotoKCal needs to be allowed to install apps. On the next screen turn on \"Allow from this source\" and go back. If you prefer, you can download it in the browser.</string>
+    <string name="update_permission_denied">Without the permission PhotoKCal can\'t install the update. You can download it in the browser and open it from your downloads.</string>
+    <string name="update_downloading_title">Downloading PhotoKCal %1$s</string>
+    <string name="update_failed_title">Update failed</string>
+    <string name="update_error_download">The download failed. Try again later or download it in the browser.</string>
+    <string name="update_error_signature">The update is signed differently from the installed app (for example a development build), so Android won\'t install it over it.</string>
+    <string name="update_error_storage">There isn\'t enough space to install the update.</string>
+    <string name="update_error_install">Android didn\'t install the update. You can download it in the browser.</string>
+    <string name="changelog_title">What\'s new</string>
+    <string name="changelog_title_version">What\'s new in PhotoKCal %1$s</string>
+    <string name="changelog_version">Version %1$s</string>
+    <string-array name="changelog_1_9_1">
+        <item>Fixed the quality score details: on some phones the panel kept jumping up and down and sometimes closed by itself as soon as you touched it. Now it stays put below the status bar and scrolls normally.</item>
+    </string-array>
+    <string-array name="changelog_1_9_0">
+        <item>Quality score of packaged products: when you scan a barcode you see a score from 0 to 100 (poor, mediocre, good, excellent). It counts nutritional quality (60 points), risky additives according to EFSA (30 points) and organic (10 points); a high-risk additive stops it at 49.</item>
+        <item>Tap the score for the details: nutritional strengths and weaknesses (sugars, salt, saturated fat, fiber, protein…), the list of additives with their risk, organic and how processed the product is, with the sources and how it is computed.</item>
+        <item>On the Home screen the score is shown next to the scanned products, together with the day\'s average quality of packaged products, weighted by calories. The score is also in Recent and favorites.</item>
+        <item>Products scanned before this version get their score too: the app looks it up on Open Food Facts in the background, one product at a time.</item>
+    </string-array>
+    <string-array name="changelog_1_8_0">
+        <item>PhotoCal is now called PhotoKCal: same app, same data, with the K of kcal in its name.</item>
+        <item>Describe your meals: type or dictate with the microphone what you ate, even the whole day (\"cappuccino and a croissant for breakfast, pasta with tomato sauce for lunch…\"). The AI recognizes the foods, estimates the amounts and splits them into meals; you check and fix everything before saving.</item>
+        <item>On the Home screen Breakfast, Lunch, Dinner and Snack are always shown, even when empty. The + next to each meal opens the same choices as the + at the bottom (photo, description, barcode, recent, manual) with that meal already selected.</item>
+        <item>The Save button is always at the bottom of the screen, above the keyboard, and with several foods it shows the total kcal: no more scrolling to the end.</item>
+        <item>Fixed: when editing a food and changing it into another one, the AI estimate kept the grams of the old one. Now the grams stay only if you typed them or the food is the same.</item>
+        <item>Gemini 3.6 Flash among the suggested models in the AI settings.</item>
+    </string-array>
+    <string-array name="changelog_1_7_0">
+        <item>Your water bottle: in Profile and goals type how much it holds, or scan its barcode or take a photo and let the AI recognize it. When you finish it, add it all with one tap: on the Home screen, in the widget, in the water reminders and by long-pressing the app icon.</item>
+        <item>On the Home screen the bottle tilts and pours water into the bar; when you reach your water goal there is a small celebration. Tapped it by mistake? Tap Undo.</item>
+        <item>Tidier Settings: a menu with one entry per topic (Appearance, Reminders, Artificial intelligence, Backup and data…) and what you chose under each entry.</item>
+        <item>More animations: numbers and bars move to their new value, the day slides sideways when you change it, foods enter and leave the list, charts grow, and while the AI looks at a photo you see where the foods will appear. They follow the Android option that removes animations.</item>
+    </string-array>
+    <string-array name="changelog_1_6_0">
+        <item>PhotoKCal news: now and then you get a notification when there is something new, such as a new feature. You can turn them off in Settings → Reminders and news.</item>
+        <item>At the first start PhotoKCal asks whether you want to send usage statistics and crash reports, to see which features are used and fix errors faster. They start off and stay off if you say no.</item>
+        <item>Your meals, amounts, weight, photos and other health data are never sent. You can change your mind in Settings → Privacy, where you\'ll also find the privacy policy.</item>
+    </string-array>
+    <string-array name="changelog_1_5_0">
+        <item>Choose your AI: in Settings → Artificial intelligence, besides Gemini, you can use OpenAI or Claude (Anthropic) with your own API key.</item>
+        <item>OpenAI-compatible: you can enter the address of another service with the same API (for example OpenRouter or Mistral) and the model name. Photos need a model that reads images.</item>
+        <item>Each AI keeps its own key and model: if you switch AI and then go back, you find them again. The Gemini key you already entered stays where it was.</item>
+        <item>When the AI doesn\'t answer or gives an invalid answer, besides Retry and Enter manually you find \"Change model\", which opens Settings right at the AI section.</item>
+        <item>The backup remembers the chosen AI and the models; the API keys stay on the phone only.</item>
+        <item>New \"New version\" reminder: in Settings → Reminders pick the time and PhotoKCal checks GitHub every day for an update. It tells you only once per version; tapping the notification shows what\'s new and lets you update.</item>
+    </string-array>
+    <string-array name="changelog_1_4_0">
+        <item>Barcode: you can now count pieces, for example 3 biscuits instead of 25 g. Choose \"pieces\" as the unit: the grams of one piece are already filled in when the package on Open Food Facts gives them, otherwise you type them.</item>
+        <item>When the serving on the package names the pieces (\"3 biscuits\", \"2 slices\"), the diary shows that name, for example \"3 biscuits (25 g)\".</item>
+        <item>Recent and favorites: from + choose \"Recent\" to add a food you already used again with one tap, with the same quantity (which you can change). The heart makes it a favorite. In the manual entry too, the foods you already used show up while you type the name.</item>
+        <item>A product you already scanned is found even without a connection, and the barcode remembers the grams per piece you corrected.</item>
+        <item>Copy: press and hold an entry to duplicate it or copy it to another day; the icon next to a meal copies the whole meal, the one at the top the whole day.</item>
+        <item>Fiber, sugars and salt: they come from Open Food Facts, the CREA tables and the AI estimate, you can type them by hand and the day total shows up in Today.</item>
+        <item>Backup: in Settings → Data you export everything to a file and restore it, choosing whether to replace the data or merge it with the one on the phone. You can also export the diary as CSV for Excel.</item>
+        <item>Health Connect: connect PhotoKCal in Settings to see steps and burned calories in Today, write weight and water and, if you want, add the burned calories to the goal of the day.</item>
+    </string-array>
+    <string-array name="changelog_1_3_0">
+        <item>PhotoKCal checks GitHub for a new version (at startup, at most once a day, or from Settings → About) and shows you what\'s new in it before you update.</item>
+        <item>The update is downloaded and installed from the app (with the permission to install apps), or in the browser.</item>
+        <item>The first time you open the app after an update, it shows what\'s new; you can read it again in Settings → About.</item>
+    </string-array>
+    <string-array name="changelog_1_2_0">
+        <item>Water: a glass counter in Today, with a goal suggested by your profile.</item>
+        <item>Home screen widget with today\'s glasses and shortcuts to add a meal.</item>
+        <item>Icon shortcuts: meal photo, manual meal, +1 glass and share today.</item>
+        <item>Water reminders at half and at the full goal.</item>
+        <item>Name and photo in the profile.</item>
+        <item>Share a day or a week with a link that opens in PhotoKCal.</item>
+    </string-array>
+    <string-array name="changelog_1_1_0">
+        <item>Profile and goals: an estimate of your needs with suggested calories and macros, which you can always type by hand.</item>
+        <item>Protein, carbs and fat goals, with the progress in Today.</item>
+        <item>Weight log with a 30, 90 and 365 day chart.</item>
+    </string-array>
+</resources>

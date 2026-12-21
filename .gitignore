@@ -1,0 +1,33 @@
+# Gradle / build
+.gradle/
+.kotlin/
+build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (sdk.dir, keystore passwords if any)
+local.properties
+
+# Keystore
+*.jks
+*.keystore
+
+# Firebase configuration: in CI it comes from the PHOTOCAL_GOOGLE_SERVICES_JSON secret
+app/google-services.json
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Generated APK/AAB
+*.apk
+*.aab
+
+# Cache of the CREA pages downloaded by tools/crea/build_crea_table.py
+tools/crea/.cache/
+
+# Local instructions for Claude Code (not part of the project)
+CLAUDE.md

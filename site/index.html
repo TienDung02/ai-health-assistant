@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="it" data-lang="it" data-title-it="PhotoKCal: come funziona" data-title-en="PhotoKCal: how it works">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PhotoKCal: app Android per contare le calorie con una foto del pasto, il codice a barre o a mano.">
+  <title>PhotoKCal: come funziona</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="home" href="/">PhotoKCal</a>
+    <div class="lang" role="group" aria-label="Lingua / Language">
+      <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <!-- Shown by site.js only at /d: someone opened a share link without the app -->
+  <div id="shared" class="card notice" hidden>
+    <div class="it">
+      <h2>Ti hanno condiviso una giornata</h2>
+      <p>Il link si apre con PhotoKCal, che mostra la giornata in sola lettura. Installa l'app (o
+        aggiornala, se ce l'hai già) e poi riapri il link dalla chat in cui l'hai ricevuto.</p>
+      <p class="muted">I dati della giornata sono nel link stesso: questa pagina non li riceve e non li salva.</p>
+    </div>
+    <div class="en">
+      <h2>Someone shared a day with you</h2>
+      <p>The link opens in PhotoKCal, which shows the day read only. Install the app (or update it,
+        if you already have it), then open the link again from the chat where you got it.</p>
+      <p class="muted">The data of the day are in the link itself: this page neither receives nor stores them.</p>
+    </div>
+    <a class="button small" href="/download"><span class="it">Scarica PhotoKCal</span><span class="en">Download PhotoKCal</span></a>
+  </div>
+
+  <header>
+    <div class="it">
+      <h1>Conta le calorie con una foto</h1>
+      <p>PhotoKCal è un'app Android per tenere il diario di quello che mangi: fotografi il piatto,
+        racconti la giornata a voce o per iscritto, scansioni il codice a barre o scrivi a mano, e
+        vedi calorie e macro della giornata rispetto ai tuoi obiettivi. Gratis, senza account e senza pubblicità.</p>
+    </div>
+    <div class="en">
+      <h1>Count calories with a photo</h1>
+      <p>PhotoKCal is an Android app to keep a diary of what you eat: take a picture of the dish,
+        tell it about your day by voice or text, scan the barcode or type it in, and see the
+        calories and macros of the day against your goals. Free, with no account and no ads.</p>
+    </div>
+    <a class="button" href="/download"><span class="it">Scarica per Android</span><span class="en">Download for Android</span></a>
+    <p class="muted"><span class="it">Android 8.0 o successivo.</span><span class="en">Android 8.0 or later.</span></p>
+  </header>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Foto del pasto</h2>
+      <p>Scatti una foto e l'intelligenza artificiale che scegli (Gemini, OpenAI, Claude o un
+        servizio compatibile) riconosce gli alimenti e ne stima i grammi. Prima di salvare rivedi ogni voce e correggi nomi e quantità. Con le
+        tabelle CREA attive, calorie e macro arrivano dalle tabelle ufficiali italiane di
+        composizione degli alimenti invece che dalla stima dell'AI.</p>
+      <p class="muted">Serve la chiave API del servizio scelto, da incollare nelle impostazioni:
+        quella di Gemini si crea gratis su Google AI Studio. Resta solo sul tuo telefono.</p>
+    </div>
+    <div class="en">
+      <h2>Meal photo</h2>
+      <p>Take a photo and the AI you choose (Gemini, OpenAI, Claude or a compatible service)
+        recognises the foods and estimates their grams. You
+        review every item and fix names and amounts before saving. With the CREA tables on,
+        calories and macros come from the official Italian food composition tables instead of the
+        AI estimate.</p>
+      <p class="muted">It needs an API key for the chosen service, pasted into the settings: a Gemini
+        key is free on Google AI Studio. It stays on your phone only.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/photo-it.webp" alt="La revisione di una foto analizzata dall'AI" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/photo-en.webp" alt="The review of a photo analysed by the AI" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Descrivi i pasti</h2>
+      <p>Scrivi o detta col microfono cosa hai mangiato, anche tutta la giornata: "a colazione
+        cappuccino e cornetto, a pranzo 80 g di pasta al pomodoro e un'insalata, a cena una
+        pizza". L'AI riconosce gli alimenti, stima le quantità che non dici e li divide per pasto.
+        Prima di salvare rivedi tutto, sposti un alimento in un altro pasto o lo correggi, e salvi
+        tutto insieme. Dal + di un pasto la descrizione va tutta in quel pasto.</p>
+      <p class="muted">La voce usa il riconoscimento vocale del telefono: il testo compare nel
+        campo e puoi correggerlo prima di mandarlo all'AI.</p>
+    </div>
+    <div class="en">
+      <h2>Describe your meals</h2>
+      <p>Type or dictate what you ate, even the whole day: "cappuccino and a croissant for
+        breakfast, 80 g of pasta with tomato sauce and a salad for lunch, a pizza for dinner". The
+        AI recognises the foods, estimates the amounts you don't say and splits them into meals.
+        Before saving you review everything, move a food to another meal or fix it, and save them
+        all at once. From the + of a meal, the whole description goes to that meal.</p>
+      <p class="muted">Voice uses the phone's speech recognition: the text appears in the field
+        and you can fix it before sending it to the AI.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/describe-it.webp" alt="La descrizione dei pasti della giornata, scritta o dettata" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/describe-en.webp" alt="The description of the day's meals, typed or dictated" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Scegli l'AI</h2>
+      <p>Nella pagina Impostazioni → Intelligenza artificiale scegli chi analizza foto e descrizioni: Gemini,
+        OpenAI, Claude oppure un altro servizio compatibile con l'API di OpenAI, come OpenRouter o
+        Mistral, indicandone l'indirizzo. Per ognuno incolli la tua chiave API e scegli il modello;
+        se cambi AI e poi torni indietro, ritrovi chiave e modello di prima. Se l'AI non risponde,
+        "Cambia modello" ti porta direttamente qui.</p>
+      <p class="muted">Gemini ha una chiave gratuita; OpenAI e Claude si pagano a consumo con il
+        tuo account. Le chiavi restano solo sul telefono e non finiscono nel backup.</p>
+    </div>
+    <div class="en">
+      <h2>Choose your AI</h2>
+      <p>On the Settings → Artificial intelligence page you choose who analyses photos and descriptions:
+        Gemini, OpenAI, Claude or another service compatible with the OpenAI API, such as
+        OpenRouter or Mistral, by entering its address. For each one you paste your own API key and
+        pick the model; if you switch AI and then go back, you find the same key and model. If the
+        AI doesn't answer, "Change model" brings you straight here.</p>
+      <p class="muted">Gemini has a free key; OpenAI and Claude are paid per use with your own
+        account. The keys stay on your phone only and are not included in the backup.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/ai-it.webp" alt="La scelta dell'AI nelle impostazioni, con Claude selezionato" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/ai-en.webp" alt="The AI choice in the settings, with Claude selected" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Codice a barre</h2>
+      <p>Scansioni la confezione e i valori nutrizionali arrivano da Open Food Facts. La quantità si
+        dà in grammi, ml o pezzi (3 biscotti invece di 25 g). Un prodotto già scansionato si trova
+        anche senza connessione.</p>
+    </div>
+    <div class="en">
+      <h2>Barcode</h2>
+      <p>Scan the package and the nutrition facts come from Open Food Facts. You give the amount in
+        grams, ml or pieces (3 biscuits instead of 25 g). A product you have already scanned works
+        offline too.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/barcode-it.webp" alt="Un prodotto trovato con il codice a barre, in pezzi, con il suo punteggio qualità" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/barcode-en.webp" alt="A product found by barcode, in pieces, with its quality score" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Punteggio qualità</h2>
+      <p>Ogni prodotto scansionato ha un voto da 0 a 100: scarso, mediocre, buono o eccellente.
+        Contano la qualità nutrizionale (60 punti, con l'algoritmo del Nutri-Score), gli additivi
+        che secondo l'EFSA rischiano di superare la dose giornaliera ammissibile (30 punti) e il
+        biologico (10 punti). Tocca il voto per vedere pregi e difetti, additivi e fonti; in Oggi
+        trovi anche la qualità media dei prodotti confezionati della giornata. È una valutazione
+        indicativa, basata sui dati di Open Food Facts, non un consiglio medico.</p>
+    </div>
+    <div class="en">
+      <h2>Quality score</h2>
+      <p>Every scanned product gets a score from 0 to 100: poor, mediocre, good or excellent. It
+        counts nutritional quality (60 points, with the Nutri-Score algorithm), additives that
+        according to EFSA risk exceeding the acceptable daily intake (30 points) and organic
+        (10 points). Tap the score to see strengths and weaknesses, additives and sources; in Today
+        you also find the day's average quality of packaged products. It's an indicative rating,
+        based on Open Food Facts data, not medical advice.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/quality-it.webp" alt="Il dettaglio del punteggio qualità di un prodotto" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/quality-en.webp" alt="The details of a product's quality score" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>A mano, recenti e preferiti</h2>
+      <p>Scrivi nome e quantità, anche in tazzine, tazze o bicchieri per le bevande, e lascia che
+        l'AI stimi calorie e macro, oppure scrivili tu. Gli alimenti già usati si riaggiungono con
+        un tocco da "Recenti" e il cuore li tiene tra i preferiti. Una voce, un pasto o un giorno
+        intero si copiano in un altro giorno.</p>
+    </div>
+    <div class="en">
+      <h2>By hand, recents and favourites</h2>
+      <p>Type the name and the amount, even in espresso cups, cups or glasses for drinks, and let
+        the AI estimate calories and macros, or type them yourself. Foods you have used come back
+        with one tap from "Recents", and the heart keeps them among your favourites. An item, a
+        meal or a whole day can be copied to another day.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/recent-it.webp" alt="Recenti e preferiti" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/recent-en.webp" alt="Recents and favourites" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Oggi e obiettivi</h2>
+      <p>La schermata Oggi mostra le calorie rimaste, proteine, carboidrati e grassi, e il totale di
+        fibre, zuccheri e sale. Colazione, pranzo, cena e spuntino sono sempre in elenco: il +
+        accanto a ognuno aggiunge un alimento direttamente lì, con foto, descrizione, codice a
+        barre, recenti o a mano. Dal tuo profilo l'app stima il fabbisogno e propone gli
+        obiettivi, che puoi anche scrivere a mano (per esempio quelli del medico).</p>
+    </div>
+    <div class="en">
+      <h2>Today and goals</h2>
+      <p>The Today screen shows the calories left, protein, carbs and fat, and the total of fibre,
+        sugars and salt. Breakfast, lunch, dinner and snack are always listed: the + next to each
+        one adds a food right there, by photo, description, barcode, recents or by hand. From your
+        profile the app estimates your needs and suggests goals, which
+        you can also type by hand (for example the ones from your doctor).</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/today-it.webp" alt="La schermata Oggi con calorie, macro, acqua e qualità dei prodotti" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/today-en.webp" alt="The Today screen with calories, macros, water and product quality" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>La tua borraccia</h2>
+      <p>In Profilo e obiettivi scrivi quanto tiene la tua borraccia, oppure inquadra il codice a
+        barre della bottiglia o falle una foto e lascia che l'AI ne riconosca la capienza. Quando la
+        finisci, un tasto la aggiunge tutta: in Oggi la borraccia si inclina e versa l'acqua nella
+        barra, e se raggiungi l'obiettivo c'è un piccolo festeggiamento. Premuta per sbaglio? Tocca
+        Annulla. Lo stesso tasto c'è nel widget, nei promemoria dell'acqua e tenendo premuta l'icona
+        dell'app.</p>
+    </div>
+    <div class="en">
+      <h2>Your water bottle</h2>
+      <p>In Profile and goals type how much your bottle holds, or scan its barcode or take a photo
+        and let the AI recognise its capacity. When you finish it, one tap adds it all: on Today the
+        bottle tilts and pours the water into the bar, and reaching your goal gets a small
+        celebration. Tapped by mistake? Tap Undo. The same button is in the widget, in the water
+        reminders and on a long press of the app icon.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/bottle-it.webp" alt="La borraccia nel profilo, con nome e capienza" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/bottle-en.webp" alt="The water bottle in the profile, with name and capacity" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Acqua, peso e storico</h2>
+      <p>Un contatore dei bicchieri d'acqua con un obiettivo suggerito dal profilo, un registro del
+        peso con il grafico a 30, 90 e 365 giorni e lo storico delle calorie a 7 e 30 giorni.</p>
+    </div>
+    <div class="en">
+      <h2>Water, weight and history</h2>
+      <p>A water glass counter with a goal suggested by your profile, a weight log with a 30, 90
+        and 365 day chart, and the calorie history over 7 and 30 days.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/history-it.webp" alt="Lo storico delle calorie a 30 giorni" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/history-en.webp" alt="The 30 day calorie history" width="540" height="1135" loading="lazy">
+      <img class="it" src="/img/weight-it.webp" alt="Il grafico del peso a 90 giorni" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/weight-en.webp" alt="The 90 day weight chart" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Widget, scorciatoie e promemoria</h2>
+      <p>Il widget sulla home mostra i bicchieri di oggi, aggiunge la borraccia e apre la fotocamera
+        o l'inserimento a mano. Tenendo premuta l'icona aggiungi un bicchiere o la borraccia senza
+        aprire l'app. I promemoria dei
+        pasti e dell'acqua arrivano solo se non hai ancora registrato niente; quello "Nuova
+        versione" ti avvisa una volta quando esce un aggiornamento. Ogni tanto arriva anche una
+        notifica con le novità di PhotoKCal, che puoi spegnere.</p>
+    </div>
+    <div class="en">
+      <h2>Widget, shortcuts and reminders</h2>
+      <p>The home screen widget shows today's glasses, adds your bottle and opens the camera or the
+        manual entry. Long-press the icon to add a glass or your bottle without opening the app. Meal and water reminders only
+        come when you haven't logged anything yet; the "New version" one tells you once when an
+        update comes out. Now and then a notification with PhotoKCal news comes too, and you can
+        turn it off.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/widget-it.webp" alt="Il widget dei bicchieri d'acqua sulla home" width="430" height="370" loading="lazy">
+      <img class="en" src="/img/widget-en.webp" alt="The water glasses widget on the home screen" width="430" height="370" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card feature">
+    <div class="it">
+      <h2>Salute di Android</h2>
+      <p>Collegando Health Connect vedi passi e calorie bruciate in Oggi, PhotoKCal scrive peso e
+        acqua e, se vuoi, aggiunge le calorie bruciate all'obiettivo del giorno.</p>
+    </div>
+    <div class="en">
+      <h2>Android Health</h2>
+      <p>Connect Health Connect to see steps and burned calories in Today; PhotoKCal writes weight
+        and water and, if you want, adds the burned calories to the goal of the day.</p>
+    </div>
+  </section>
+
+  <section class="card feature shot">
+    <div class="it">
+      <h2>Condivisione</h2>
+      <p>Condividi un giorno o una settimana con un link, scegliendo cosa nascondere. Chi lo apre
+        con PhotoKCal vede la giornata in sola lettura, senza che finisca nel suo diario.</p>
+    </div>
+    <div class="en">
+      <h2>Sharing</h2>
+      <p>Share a day or a week with a link, choosing what to hide. Whoever opens it with PhotoKCal
+        sees the day read only, without it ending up in their diary.</p>
+    </div>
+    <div class="shots">
+      <img class="it" src="/img/share-it.webp" alt="L'anteprima di una giornata condivisa" width="540" height="1135" loading="lazy">
+      <img class="en" src="/img/share-en.webp" alt="The preview of a shared day" width="540" height="1135" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="it">
+      <h2>I tuoi dati restano sul telefono</h2>
+      <p>Nessun account: il diario è salvato solo sul telefono. Dall'app escono solo le foto e i
+        testi che chiedi di analizzare (all'AI che hai scelto, con la tua chiave), i codici a barre
+        (a Open Food Facts) e il controllo degli aggiornamenti (su GitHub). Statistiche d'uso e
+        report degli errori partono spenti e vengono inviati solo se li consenti, senza i tuoi dati
+        sulla salute: i dettagli sono nell'<a href="/privacy">informativa sulla privacy</a>. In
+        Impostazioni → Backup e dati esporti tutto in un file di backup, o il diario in CSV per Excel.</p>
+    </div>
+    <div class="en">
+      <h2>Your data stay on your phone</h2>
+      <p>No account: the diary is stored on the phone only. The only things that leave the app are
+        the photos and texts you ask to analyse (to the AI you chose, with your key), the barcodes
+        (to Open Food Facts) and the update check (on GitHub). Usage statistics and error reports
+        start off and are sent only if you allow them, without your health data: the details are in
+        the <a href="/privacy">privacy policy</a>. In Settings → Backup and data you export everything to a
+        backup file, or the diary to CSV for Excel.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="it">
+      <h2>Installazione e aggiornamenti</h2>
+      <p>PhotoKCal non è sul Play Store: si scarica l'APK da questo sito. Poi l'app controlla da sola
+        le nuove versioni, ti mostra le novità e si aggiorna con un tocco. È in italiano e in
+        inglese, con temi chiaro, scuro e viola.</p>
+    </div>
+    <div class="en">
+      <h2>Install and updates</h2>
+      <p>PhotoKCal isn't on the Play Store: you download the APK from this site. Then the app checks
+        for new versions by itself, shows you what's new and updates with one tap. It's in Italian
+        and English, with light, dark and purple themes.</p>
+    </div>
+    <a class="button" href="/download"><span class="it">Scarica PhotoKCal</span><span class="en">Download PhotoKCal</span></a>
+    <p class="muted"><span class="it">Il codice è pubblico su</span><span class="en">The source code is public on</span>
+      <a href="https://github.com/EmanueleMelini/PhotoCal">GitHub</a>.</p>
+  </section>
+</main>
+</body>
+</html>
