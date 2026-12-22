@@ -112,7 +112,7 @@ class AppContainer(context: Context) {
         // A meal logged today makes its pending reminder pointless
         if (date == LocalDate.now()) reminderNotifier.cancelMeal(meal)
     }
-    private val reminderNotifier: ReminderNotifier =
+    val reminderNotifier: ReminderNotifier =
         ReminderNotifier(context, foodRepository, waterRepository, settingsRepository)
     val reminderScheduler = ReminderScheduler(context, settingsRepository)
     val aiService = AiService(settingsRepository, AiHttp(httpClient))

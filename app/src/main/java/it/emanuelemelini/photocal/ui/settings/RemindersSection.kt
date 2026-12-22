@@ -67,7 +67,7 @@ fun RemindersSection(
         color = MaterialTheme.colorScheme.onSurfaceVariant,
     )
 
-    if (!notificationsAllowed && (newsEnabled || reminders.values.any { it.enabled })) {
+    if (!notificationsAllowed && reminders.values.any { it.enabled }) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(
                 stringResource(R.string.settings_notifications_off),

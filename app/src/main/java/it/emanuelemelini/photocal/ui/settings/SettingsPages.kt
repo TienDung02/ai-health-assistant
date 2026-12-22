@@ -340,3 +340,9 @@ private fun AiPage(settings: Settings, viewModel: SettingsViewModel, showMessage
         modifier = Modifier.fillMaxWidth(),
     ) { Text(stringResource(R.string.action_save)) }
 }
+
+/** AI connection test result: kept from the original, without telemetry or privacy parts. */
+@Composable
+private fun ResultText(text: String, color: Color) {
+    Text(text, color = color, style = MaterialTheme.typography.bodyMedium)
+}

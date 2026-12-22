@@ -53,7 +53,6 @@ enum class SettingsPage(@StringRes val titleRes: Int) {
     AI(R.string.settings_ai_title),
     HEALTH(R.string.health_title),
     DATA(R.string.settings_data),
-    PRIVACY(R.string.privacy_title),
     ABOUT(R.string.settings_about),
 }
 
@@ -108,7 +107,6 @@ fun SettingsScreen(
                 pageRow(painterResource(R.drawable.ic_auto_awesome), SettingsPage.AI, aiSummary(settings), onOpenPage),
                 pageRow(rememberVectorPainter(Icons.Default.Favorite), SettingsPage.HEALTH, healthSummary(settings), onOpenPage),
                 pageRow(painterResource(R.drawable.ic_save), SettingsPage.DATA, stringResource(R.string.settings_summary_data), onOpenPage),
-                pageRow(rememberVectorPainter(Icons.Default.Lock), SettingsPage.PRIVACY, stringResource(R.string.settings_summary_privacy), onOpenPage),
                 pageRow(
                     rememberVectorPainter(Icons.Default.Info), SettingsPage.ABOUT,
                     stringResource(R.string.settings_version, BuildConfig.VERSION_NAME), onOpenPage,
