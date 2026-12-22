@@ -8,9 +8,6 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Reminder alarms are lost on reboot and must be scheduled again -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-    <!-- In-app updates from GitHub Releases: the user still grants "Install unknown apps" and
-         confirms every install -->
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <!-- Health Connect: requested only when the user connects it in Settings -->
     <uses-permission android:name="android.permission.health.READ_STEPS" />
     <uses-permission android:name="android.permission.health.READ_ACTIVE_CALORIES_BURNED" />
@@ -25,17 +22,6 @@
             <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
         </intent>
     </queries>
-
-    <!-- Advertising permissions merged in by Firebase Analytics (play-services-measurement): not used, removed -->
-    <uses-permission
-        android:name="com.google.android.gms.permission.AD_ID"
-        tools:node="remove" />
-    <uses-permission
-        android:name="android.permission.ACCESS_ADSERVICES_AD_ID"
-        tools:node="remove" />
-    <uses-permission
-        android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"
-        tools:node="remove" />
 
     <application
         android:name=".PhotoCalApp"
@@ -168,11 +154,6 @@
             android:name=".ui.widget.WaterWidgetActionReceiver"
             android:exported="false" />
 
-        <!-- Result of the update install session (explicit PendingIntent from PackageInstaller) -->
-        <receiver
-            android:name=".data.update.UpdateInstallReceiver"
-            android:exported="false" />
-
         <!-- Lets AppCompat persist the in-app language choice before Android 13 -->
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
@@ -183,51 +164,6 @@
                 android:value="true" />
         </service>
 
-        <!-- Firebase: statistics and crash reports stay off until the user agrees (Telemetry),
-             and never with advertising ids -->
-        <meta-data
-            android:name="firebase_analytics_collection_enabled"
-            android:value="false" />
-        <meta-data
-            android:name="firebase_crashlytics_collection_enabled"
-            android:value="false" />
-        <meta-data
-            android:name="google_analytics_adid_collection_enabled"
-            android:value="false" />
-        <meta-data
-            android:name="google_analytics_ssaid_collection_enabled"
-            android:value="false" />
-        <meta-data
-            android:name="google_analytics_default_allow_analytics_storage"
-            android:value="false" />
-        <meta-data
-            android:name="google_analytics_default_allow_ad_storage"
-            android:value="false" />
-        <meta-data
-            android:name="google_analytics_default_allow_ad_user_data"
-            android:value="false" />
-        <meta-data
-            android:name="google_analytics_default_allow_ad_personalization_signals"
-            android:value="false" />
-
-        <!-- PhotoCal news (Firebase Cloud Messaging topics): shown by the system when the app
-             is in the background, by the service when it is in the foreground -->
-        <service
-            android:name=".data.push.NewsMessagingService"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-            </intent-filter>
-        </service>
-        <meta-data
-            android:name="com.google.firebase.messaging.default_notification_channel_id"
-            android:value="news" />
-        <meta-data
-            android:name="com.google.firebase.messaging.default_notification_icon"
-            android:resource="@drawable/ic_notification" />
-        <meta-data
-            android:name="com.google.firebase.messaging.default_notification_color"
-            android:resource="@color/notification_accent" />
 
         <!-- Download the Play services barcode scanner module at install time -->
         <meta-data

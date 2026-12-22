@@ -113,12 +113,6 @@ fun PhotoCalNavHost(
     onLaunchRequestHandled: () -> Unit,
 ) {
     val navController = rememberNavController()
-    val telemetry = appContainer().telemetry
-
-    // Usage statistics (if allowed): which screens are opened, never their arguments
-    LaunchedEffect(navController) {
-        navController.currentBackStackEntryFlow.collect { entry -> telemetry.logScreen(screenName(entry.destination)) }
-    }
 
     // Material shared axis: the new screen comes in from the right, Back goes the other way
     NavHost(
@@ -264,8 +258,6 @@ fun PhotoCalNavHost(
             is LaunchRequest.OpenShared -> navController.navigate(SharedViewRoute(request.payload))
             LaunchRequest.ShareToday -> navController.navigate(ShareRoute(todayEpochDay))
             LaunchRequest.HealthPrivacy -> navController.navigate(HealthPrivacyRoute)
-            // The dialog is shown by MainActivity over Today
-            LaunchRequest.ShowUpdate -> Unit
         }
         onLaunchRequestHandled()
     }

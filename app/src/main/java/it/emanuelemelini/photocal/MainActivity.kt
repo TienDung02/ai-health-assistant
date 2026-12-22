@@ -17,10 +17,8 @@ import it.emanuelemelini.photocal.data.prefs.Settings
 import it.emanuelemelini.photocal.data.prefs.ThemeMode
 import it.emanuelemelini.photocal.ui.LaunchRequest
 import it.emanuelemelini.photocal.ui.PhotoCalNavHost
-import it.emanuelemelini.photocal.ui.privacy.PrivacyConsent
 import it.emanuelemelini.photocal.ui.shortcuts.AppShortcuts
 import it.emanuelemelini.photocal.ui.theme.PhotoCalTheme
-import it.emanuelemelini.photocal.ui.update.UpdateDialogs
 import kotlinx.coroutines.launch
 
 /** AppCompatActivity (instead of ComponentActivity) so the in-app language works before Android 13. */
@@ -38,19 +36,13 @@ class MainActivity : AppCompatActivity() {
         if (savedInstanceState == null) launchRequest = LaunchRequest.from(intent)
         val container = (application as PhotoCalApp).container
         // Once a day at most, and not again on recreation
-        if (savedInstanceState == null) {
-            container.appUpdater.checkAutomatically(ignoreDailyLimit = launchRequest == LaunchRequest.ShowUpdate)
-        }
         val settingsRepository = container.settingsRepository
         // Also after a language change, which recreates the activity: widget and shortcut
         // labels follow it
         container.applicationScope.launch {
             container.waterWidget.update()
             AppShortcuts.publish(this@MainActivity.applicationContext)
-            // News in the app language
-            container.newsTopics.sync()
         }
-        container.telemetry.setLanguage(AppLocale.language)
         setContent {
             val settings: Settings? by settingsRepository.settings.collectAsStateWithLifecycle(initialValue = null)
             // Until preferences are loaded (a few ms) the window background stays visible:
@@ -78,21 +70,13 @@ class MainActivity : AppCompatActivity() {
                     launchRequest = launchRequest,
                     onLaunchRequestHandled = { launchRequest = null },
                 )
-                // First the privacy question, then changelog and updates
-                PrivacyConsent(pending = current.privacyConsentPending, newsNotifications = current.newsNotifications)
-                if (!current.privacyConsentPending) UpdateDialogs()
             }
         }
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        LaunchRequest.from(intent)?.let { request ->
-            launchRequest = request
-            if (request == LaunchRequest.ShowUpdate) {
-                (application as PhotoCalApp).container.appUpdater.checkAutomatically(ignoreDailyLimit = true)
-            }
-        }
+        LaunchRequest.from(intent)?.let { launchRequest = it }
     }
 
     private companion object {

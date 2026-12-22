@@ -74,8 +74,6 @@ fun SettingsScreen(
             container.settingsRepository,
             container.aiService,
             container.reminderScheduler,
-            container.appUpdater,
-            container.newsTopics,
         )
     }
     val settings by viewModel.appearance.collectAsStateWithLifecycle()

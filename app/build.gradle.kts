@@ -6,11 +6,6 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.ksp)
     alias(libs.plugins.room)
-    // Firebase: reads app/google-services.json (not in the repository: from the Firebase console,
-    // or the PHOTOCAL_GOOGLE_SERVICES_JSON secret in CI) and uploads the R8 mapping of release
-    // builds, so Crashlytics shows readable stack traces
-    alias(libs.plugins.google.services)
-    alias(libs.plugins.firebase.crashlytics)
 }
 
 /**
@@ -132,11 +127,6 @@ dependencies {
     implementation(libs.androidx.exifinterface)
     implementation(libs.androidx.health.connect)
     implementation(libs.play.services.code.scanner)
-
-    implementation(platform(libs.firebase.bom))
-    implementation(libs.firebase.analytics)
-    implementation(libs.firebase.crashlytics)
-    implementation(libs.firebase.messaging)
 
     testImplementation(libs.junit)
 }

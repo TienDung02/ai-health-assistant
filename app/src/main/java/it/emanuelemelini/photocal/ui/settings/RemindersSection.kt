@@ -40,16 +40,13 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 
 /**
- * Reminder switches and times, then the PhotoCal news (push); asks for the notification
- * permission when one of them is turned on.
+ * Reminder switches and times; asks for the notification permission when one of them is turned on.
  */
 @Composable
 fun RemindersSection(
     reminders: Map<ReminderType, ReminderConfig>,
     onEnabledChange: (ReminderType, Boolean) -> Unit,
     onTimeChange: (ReminderType, LocalTime) -> Unit,
-    newsEnabled: Boolean,
-    onNewsChange: (Boolean) -> Unit,
 ) {
     val context = LocalContext.current
     var notificationsAllowed by remember { mutableStateOf(notificationsAllowed(context)) }
@@ -108,25 +105,6 @@ fun RemindersSection(
                 },
             )
         }
-    }
-
-    // Not a reminder: sent from Firebase when there is something new, at no set time
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Column(Modifier.weight(1f)) {
-            Text(stringResource(R.string.settings_news), style = MaterialTheme.typography.bodyLarge)
-            Text(
-                stringResource(R.string.settings_news_hint),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-        Switch(
-            checked = newsEnabled,
-            onCheckedChange = { enabled ->
-                onNewsChange(enabled)
-                if (enabled && needsNotificationPermission(context)) permissionRequest.launch(Manifest.permission.POST_NOTIFICATIONS)
-            },
-        )
     }
 
     editing?.let { config ->

@@ -6,7 +6,6 @@ import it.emanuelemelini.photocal.data.ai.gemini.GeminiClient
 import it.emanuelemelini.photocal.data.ai.openai.OpenAiClient
 import it.emanuelemelini.photocal.data.nutrition.Bottle
 import it.emanuelemelini.photocal.data.prefs.SettingsRepository
-import it.emanuelemelini.photocal.data.telemetry.Telemetry
 import kotlinx.coroutines.flow.first
 import kotlin.math.roundToInt
 
@@ -17,7 +16,6 @@ import kotlin.math.roundToInt
 class AiService(
     private val settingsRepository: SettingsRepository,
     http: AiHttp,
-    private val telemetry: Telemetry,
 ) {
     private val clients: Map<AiProvider, AiClient> = mapOf(
         AiProvider.GEMINI to GeminiClient(http),
@@ -74,10 +72,8 @@ class AiService(
         val result = try {
             analyze(provider, settings.aiConfig(provider).checked(provider), request)
         } catch (e: AiException) {
-            telemetry.logAiRequest(provider, photo = jpeg != null, error = e)
             throw e
         }
-        telemetry.logAiRequest(provider, photo = jpeg != null, error = null)
         return result
     }
 

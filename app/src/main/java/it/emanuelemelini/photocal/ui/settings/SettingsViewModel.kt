@@ -14,11 +14,8 @@ import it.emanuelemelini.photocal.data.ai.AiService
 import it.emanuelemelini.photocal.data.prefs.Settings
 import it.emanuelemelini.photocal.data.prefs.SettingsRepository
 import it.emanuelemelini.photocal.data.prefs.ThemeMode
-import it.emanuelemelini.photocal.data.push.NewsTopics
 import it.emanuelemelini.photocal.data.reminders.ReminderScheduler
 import it.emanuelemelini.photocal.data.reminders.ReminderType
-import it.emanuelemelini.photocal.data.update.AppUpdater
-import it.emanuelemelini.photocal.data.update.UpdateState
 import it.emanuelemelini.photocal.ui.UiText
 import it.emanuelemelini.photocal.ui.toUiText
 import it.emanuelemelini.photocal.ui.uiText
@@ -41,8 +38,6 @@ class SettingsViewModel(
     private val settingsRepository: SettingsRepository,
     private val aiService: AiService,
     private val reminderScheduler: ReminderScheduler,
-    private val appUpdater: AppUpdater,
-    private val newsTopics: NewsTopics,
 ) : ViewModel() {
 
     /** AI shown in Settings; it becomes the one in use with Save. */
@@ -128,32 +123,6 @@ class SettingsViewModel(
             settingsRepository.setReminderTime(type, time)
             reminderScheduler.reschedule(type)
         }
-    }
-
-    fun setNewsNotifications(enabled: Boolean) {
-        viewModelScope.launch {
-            settingsRepository.setNewsNotifications(enabled)
-            newsTopics.sync()
-        }
-    }
-
-    /** Applied by the app as soon as they are saved (Telemetry). */
-    fun setUsageStats(enabled: Boolean) {
-        viewModelScope.launch { settingsRepository.setUsageStats(enabled) }
-    }
-
-    fun setCrashReports(enabled: Boolean) {
-        viewModelScope.launch { settingsRepository.setCrashReports(enabled) }
-    }
-
-    /** A found update opens its dialog over every screen; the other results stay here. */
-    val updateState: StateFlow<UpdateState> = appUpdater.state
-
-    fun checkForUpdates() = appUpdater.checkNow()
-
-    override fun onCleared() {
-        // "Up to date" or "check failed" would be stale the next time Settings opens
-        if (updateState.value == UpdateState.UpToDate || updateState.value == UpdateState.CheckFailed) appUpdater.dismiss()
     }
 
     /** Tests the entered values (even if not saved yet). */

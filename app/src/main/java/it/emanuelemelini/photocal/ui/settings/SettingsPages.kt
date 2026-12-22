@@ -75,10 +75,7 @@ import it.emanuelemelini.photocal.data.ai.AiProvider
 import it.emanuelemelini.photocal.data.crea.CreaTable
 import it.emanuelemelini.photocal.data.prefs.Settings
 import it.emanuelemelini.photocal.data.prefs.ThemeMode
-import it.emanuelemelini.photocal.data.update.Changelog
-import it.emanuelemelini.photocal.data.update.UpdateState
 import it.emanuelemelini.photocal.ui.appContainer
-import it.emanuelemelini.photocal.ui.update.ChangelogDialog
 import kotlinx.coroutines.launch
 
 /**
@@ -98,8 +95,6 @@ fun SettingsPageScreen(
             container.settingsRepository,
             container.aiService,
             container.reminderScheduler,
-            container.appUpdater,
-            container.newsTopics,
         )
     }
     val snackbarHostState = remember { SnackbarHostState() }
@@ -135,21 +130,16 @@ fun SettingsPageScreen(
                     reminders = settings.reminders,
                     onEnabledChange = viewModel::setReminderEnabled,
                     onTimeChange = viewModel::setReminderTime,
-                    newsEnabled = settings.newsNotifications,
-                    onNewsChange = viewModel::setNewsNotifications,
                 )
                 SettingsPage.AI -> AiPage(settings, viewModel, showMessage)
                 SettingsPage.HEALTH -> HealthSection(onOpenPrivacy = onOpenHealthPrivacy)
                 SettingsPage.DATA -> DataSection(onMessage = showMessage)
-                SettingsPage.PRIVACY -> PrivacySection(
-                    usageStats = settings.usageStats ?: false,
-                    crashReports = settings.crashReports ?: false,
-                    onUsageStatsChange = viewModel::setUsageStats,
-                    onCrashReportsChange = viewModel::setCrashReports,
-                )
                 SettingsPage.ABOUT -> {
-                    val updateState by viewModel.updateState.collectAsStateWithLifecycle()
-                    AboutPage(updateState = updateState, onCheckForUpdates = viewModel::checkForUpdates)
+                    ListItem(
+                        headlineContent = { Text(stringResource(R.string.settings_version, BuildConfig.VERSION_NAME)) },
+                        supportingContent = { Text(stringResource(R.string.settings_whats_new)) },
+                        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                    )
                 }
             }
         }
@@ -349,46 +339,4 @@ private fun AiPage(settings: Settings, viewModel: SettingsViewModel, showMessage
         },
         modifier = Modifier.fillMaxWidth(),
     ) { Text(stringResource(R.string.action_save)) }
-}
-
-/** Installed version, changelog and manual update check. */
-@Composable
-private fun AboutPage(updateState: UpdateState, onCheckForUpdates: () -> Unit) {
-    var showChangelog by rememberSaveable { mutableStateOf(false) }
-    ListItem(
-        headlineContent = { Text(stringResource(R.string.settings_version, BuildConfig.VERSION_NAME)) },
-        supportingContent = { Text(stringResource(R.string.settings_whats_new)) },
-        trailingContent = {
-            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
-        },
-        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-        modifier = Modifier.clickable { showChangelog = true },
-    )
-    val checking = updateState == UpdateState.Checking
-    OutlinedButton(
-        onClick = onCheckForUpdates,
-        enabled = !checking,
-        modifier = Modifier.fillMaxWidth(),
-    ) {
-        if (checking) {
-            CircularProgressIndicator(strokeWidth = 2.dp, modifier = Modifier.size(18.dp))
-            Spacer(Modifier.width(12.dp))
-        }
-        Text(stringResource(R.string.settings_check_updates))
-    }
-    when (updateState) {
-        UpdateState.UpToDate -> ResultText(stringResource(R.string.settings_up_to_date), MaterialTheme.colorScheme.primary)
-        UpdateState.CheckFailed -> ResultText(stringResource(R.string.settings_check_failed), MaterialTheme.colorScheme.error)
-        else -> Unit
-    }
-    if (showChangelog) {
-        // Every version installed so far, newest first
-        val entries = remember { Changelog.entries.filter { it.versionCode <= BuildConfig.VERSION_CODE } }
-        ChangelogDialog(entries, onDismiss = { showChangelog = false })
-    }
-}
-
-@Composable
-private fun ResultText(text: String, color: Color) {
-    Text(text, color = color, style = MaterialTheme.typography.bodyMedium)
 }
